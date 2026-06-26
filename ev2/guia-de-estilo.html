@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guía de Estilo · Emprendedores Itinerantes</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: #F5F0EB;
+    color: #2D2D2D;
+    padding: 40px;
+  }
+  .container { max-width: 1100px; margin: 0 auto; }
+  
+  h1 { font-size: 36px; font-weight: 800; margin-bottom: 8px; }
+  h2 { font-size: 26px; font-weight: 700; margin-bottom: 24px; padding-bottom: 12px; border-bottom: 3px solid #D4A373; }
+  h3 { font-size: 18px; font-weight: 600; margin-bottom: 16px; color: #B8864E; }
+  
+  .section { background: white; border-radius: 16px; padding: 40px; margin-bottom: 32px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+  .subtitle { font-size: 14px; color: #6B6B6B; margin-bottom: 24px; }
+
+  /* Color swatches */
+  .color-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 16px; }
+  .swatch { border-radius: 12px; overflow: hidden; border: 1px solid #eee; }
+  .swatch .preview { height: 100px; }
+  .swatch .info { padding: 12px; }
+  .swatch .info .name { font-size: 13px; font-weight: 600; }
+  .swatch .info .code { font-size: 12px; color: #888; font-family: monospace; }
+
+  /* Typography */
+  .type-sample { margin-bottom: 24px; }
+  .type-sample .label { font-size: 12px; color: #888; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+  .type-sample .example { padding: 8px 0; }
+
+  /* Spacing */
+  .spacing-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+  .spacing-item { background: #FAF5EE; border-radius: 10px; padding: 16px; }
+  .spacing-item .box { background: #D4A373; border-radius: 4px; margin-bottom: 8px; }
+  .spacing-item .name { font-size: 13px; font-weight: 600; }
+  .spacing-item .value { font-size: 12px; color: #888; font-family: monospace; }
+
+  /* Component specs */
+  .component { border: 1px solid #E8E3DE; border-radius: 12px; padding: 24px; margin-bottom: 20px; }
+  .component .preview { margin-bottom: 16px; }
+  .component .specs { font-size: 13px; color: #555; line-height: 1.8; }
+  .component .specs strong { color: #2D2D2D; }
+
+  .btn { display: inline-flex; align-items: center; gap: 6px; padding: 10px 24px; border-radius: 30px; font-size: 14px; font-weight: 600; border: none; cursor: pointer; text-decoration: none; }
+  .btn-primary { background: #D4A373; color: white; }
+  .btn-secondary { background: white; color: #2D2D2D; border: 2px solid #D4A373; }
+  .btn-whatsapp { background: #25D366; color: white; }
+  .btn-instagram { background: #E1306C; color: white; }
+  .btn-sm { padding: 6px 16px; font-size: 12px; }
+
+  .card-example { width: 220px; border: 1px solid #F0EBE5; border-radius: 14px; overflow: hidden; }
+  .card-example .img { height: 140px; background: #F5EDE4; display: flex; align-items: center; justify-content: center; font-size: 36px; }
+  .card-example .body { padding: 14px; }
+  .card-example .body .tag { font-size: 11px; color: #B8864E; font-weight: 600; }
+  .card-example .body h4 { font-size: 14px; font-weight: 600; margin: 4px 0; }
+  .card-example .body p { font-size: 12px; color: #6B6B6B; }
+  .card-example .body .price { font-size: 16px; font-weight: 700; color: #E76F51; margin-top: 8px; }
+
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th { text-align: left; padding: 12px; background: #FAF5EE; font-weight: 600; border-bottom: 2px solid #D4A373; }
+  td { padding: 12px; border-bottom: 1px solid #F0EBE5; }
+  tr:hover td { background: #FCF9F5; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div style="text-align:center; margin-bottom:48px;">
+    <img src="https://emprendedoresitinerantes.cl/wp-content/uploads/2025/01/PROPUESTA-FINAL.png" alt="Logo Emprendedores Itinerantes" style="height:60px; margin-bottom:16px;">
+    <h1>Guía de Estilo</h1>
+    <p style="font-size:16px; color:#6B6B6B;">Emprendedores Itinerantes — Propuesta de Mejora</p>
+    <p style="font-size:13px; color:#888; margin-top:4px;">Documento de especificaciones de diseño para la interfaz web</p>
+  </div>
+
+  <!-- ===== 1. COLOR PALETTE ===== -->
+  <div class="section">
+    <h2>1. Paleta de Colores</h2>
+    <p class="subtitle">Se eligió una paleta cálida y terrosa que refleja la artesanía, la naturaleza y la calidez del mercado local.</p>
+    
+    <h3>Colores Principales</h3>
+    <div class="color-grid" style="margin-bottom:32px;">
+      <div class="swatch">
+        <div class="preview" style="background:#D4A373;"></div>
+        <div class="info"><div class="name">Primary · Arena</div><div class="code">#D4A373</div></div>
+      </div>
+      <div class="swatch">
+        <div class="preview" style="background:#B8864E;"></div>
+        <div class="info"><div class="name">Primary Dark · Ocre</div><div class="code">#B8864E</div></div>
+      </div>
+      <div class="swatch">
+        <div class="preview" style="background:#F0D5B8;"></div>
+        <div class="info"><div class="name">Primary Light · Crema</div><div class="code">#F0D5B8</div></div>
+      </div>
+      <div class="swatch">
+        <div class="preview" style="background:#8CB369;"></div>
+        <div class="info"><div class="name">Secondary · Verde</div><div class="code">#8CB369</div></div>
+      </div>
+      <div class="swatch">
+        <div class="preview" style="background:#E76F51;"></div>
+        <div class="info"><div class="name">Accent · Terracota</div><div class="code">#E76F51</div></div>
+      </div>
+    </div>
+
+    <h3>Colores Neutros</h3>
+    <div class="color-grid" style="margin-bottom:32px;">
+      <div class="swatch">
+        <div class="preview" style="background:#FCF9F5;"></div>
+        <div class="info"><div class="name">Background</div><div class="code">#FCF9F5</div></div>
+      </div>
+      <div class="swatch">
+        <div class="preview" style="background:#FAF5EE;"></div>
+        <div class="info"><div class="name">Bg Dark</div><div class="code">#FAF5EE</div></div>
+      </div>
+      <div class="swatch">
+        <div class="preview" style="background:#FFFFFF;"></div>
+        <div class="info"><div class="name">White</div><div class="code">#FFFFFF</div></div>
+      </div>
+      <div class="swatch">
+        <div class="preview" style="background:#2D2D2D;"></div>
+        <div class="info"><div class="name">Text</div><div class="code">#2D2D2D</div></div>
+      </div>
+      <div class="swatch">
+        <div class="preview" style="background:#6B6B6B;"></div>
+        <div class="info"><div class="name">Text Light</div><div class="code">#6B6B6B</div></div>
+      </div>
+    </div>
+
+    <h3>Colores de Marcas / Acción</h3>
+    <div class="color-grid">
+      <div class="swatch">
+        <div class="preview" style="background:#25D366;"></div>
+        <div class="info"><div class="name">WhatsApp</div><div class="code">#25D366</div></div>
+      </div>
+      <div class="swatch">
+        <div class="preview" style="background:#E1306C;"></div>
+        <div class="info"><div class="name">Instagram</div><div class="code">#E1306C</div></div>
+      </div>
+      <div class="swatch">
+        <div class="preview" style="background:#4285F4;"></div>
+        <div class="info"><div class="name">Google Maps</div><div class="code">#4285F4</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== 2. TYPOGRAPHY ===== -->
+  <div class="section">
+    <h2>2. Tipografía</h2>
+    <p class="subtitle">Se utiliza la familia tipográfica <strong>Segoe UI</strong> (sistema) para una óptima legibilidad web. Alternativa: sistema sans-serif.</p>
+    
+    <div class="type-sample">
+      <div class="label">H1 · Título principal (44px)</div>
+      <div class="example" style="font-size:44px; font-weight:800;">Descubre el talento local</div>
+    </div>
+    <div class="type-sample">
+      <div class="label">H2 · Título de sección (28px)</div>
+      <div class="example" style="font-size:28px; font-weight:700;">Vitrina Virtual</div>
+    </div>
+    <div class="type-sample">
+      <div class="label">H3 · Subtítulo / Nombre (17px)</div>
+      <div class="example" style="font-size:17px; font-weight:600;">Vilma Arenas Díaz</div>
+    </div>
+    <div class="type-sample">
+      <div class="label">Body · Texto general (14px)</div>
+      <div class="example" style="font-size:14px; font-weight:400; color:#6B6B6B; line-height:1.6;">Un espacio donde la creatividad y la pasión se transforman en productos únicos para ti. Apoya a emprendedores de tu comunidad.</div>
+    </div>
+    <div class="type-sample">
+      <div class="label">Small · Texto secundario (12px)</div>
+      <div class="example" style="font-size:12px; font-weight:400; color:#6B6B6B;">El Rincón de Mi Guegue · Alimentación</div>
+    </div>
+    <div class="type-sample">
+      <div class="label">Precio · Destacado (18px)</div>
+      <div class="example" style="font-size:18px; font-weight:700; color:#E76F51;">$5.000</div>
+    </div>
+  </div>
+
+  <!-- ===== 3. SPACING SYSTEM ===== -->
+  <div class="section">
+    <h2>3. Sistema de Espaciado y Márgenes</h2>
+    <p class="subtitle">Sistema de espaciado basado en incrementos de 4px para consistencia visual.</p>
+
+    <table style="margin-bottom:24px;">
+      <tr><th>Token</th><th>Tamaño</th><th>Uso</th></tr>
+      <tr><td>spacing-1</td><td>4px</td><td>Iconos pequeños, detalles</td></tr>
+      <tr><td>spacing-2</td><td>8px</td><td>Gap entre icono y texto, badges</td></tr>
+      <tr><td>spacing-3</td><td>12px</td><td>Separación entre tags, padding interno</td></tr>
+      <tr><td>spacing-4</td><td>16px</td><td>Gap entre cards, padding de cards</td></tr>
+      <tr><td>spacing-5</td><td>24px</td><td>Gap de grid, margen entre secciones</td></tr>
+      <tr><td>spacing-6</td><td>32px</td><td>Separación de filtros, padding de contenedores</td></tr>
+      <tr><td>spacing-7</td><td>40px</td><td>Padding de secciones, header</td></tr>
+      <tr><td>spacing-8</td><td>60px</td><td>Margen entre bloques grandes</td></tr>
+    </table>
+
+    <h3>Márgenes específicos entre elementos</h3>
+    <table>
+      <tr><th>Relación</th><th>Distancia</th></tr>
+      <tr><td>Entre navbar y hero</td><td>0px (contiguo)</td></tr>
+      <tr><td>Entre título de sección y subtítulo</td><td>8px</td></tr>
+      <tr><td>Entre subtítulo y grid de productos</td><td>36px</td></tr>
+      <tr><td>Entre cards de producto (gap de grid)</td><td>24px</td></tr>
+      <tr><td>Entre pills de categoría</td><td>10px</td></tr>
+      <tr><td>Padding interno de card (body)</td><td>16px</td></tr>
+      <tr><td>Entre precio y botón en card</td><td>12px</td></tr>
+      <tr><td>Padding lateral del contenedor</td><td>40px</td></tr>
+      <tr><td>Entre secciones en página</td><td>60px</td></tr>
+      <tr><td>Entre perfil de emprendedor y grid de productos</td><td>40px</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== 4. COMPONENTS ===== -->
+  <div class="section">
+    <h2>4. Componentes de Interfaz</h2>
+    <p class="subtitle">Especificaciones de los elementos visuales utilizados en el mockup.</p>
+
+    <!-- Buttons -->
+    <h3>4.1 Botones</h3>
+    <div class="component">
+      <div class="preview" style="display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
+        <button class="btn btn-primary">Explorar productos →</button>
+        <button class="btn btn-secondary">Ver más</button>
+        <button class="btn btn-whatsapp">💬 WhatsApp</button>
+        <button class="btn btn-instagram">📸 Instagram</button>
+        <button class="btn btn-primary btn-sm">💬 Contactar</button>
+      </div>
+      <div class="specs">
+        <strong>Todos los botones:</strong> Border-radius: 30px (pill), Font-weight: 600, Cursor: pointer, Transition: 0.3s<br>
+        <strong>Botón primario:</strong> Background #D4A373, Color blanco, Hover: #B8864E<br>
+        <strong>Botón secundario:</strong> Background blanco, Borde 2px solid #D4A373, Color #2D2D2D<br>
+        <strong>Botón WhatsApp:</strong> Background #25D366, Color blanco<br>
+        <strong>Botón Instagram:</strong> Background #E1306C, Color blanco<br>
+        <strong>Botón sm (small):</strong> Padding: 6px 16px, Font-size: 12px<br>
+        <strong>Altura estándar:</strong> 44-48px
+      </div>
+    </div>
+
+    <!-- Cards -->
+    <h3>4.2 Cards de Producto</h3>
+    <div class="component" style="display:flex; gap:24px; align-items:flex-start;">
+      <div class="card-example">
+        <div class="img" style="overflow:hidden;"><img src="https://emprendedoresitinerantes.cl/wp-content/uploads/2025/01/04-324x324.jpg" alt="Poncho" style="width:100%;height:100%;object-fit:cover;"></div>
+        <div class="body">
+          <div class="tag">El Telar de Jovita</div>
+          <h4>Poncho artesanal</h4>
+          <p>Tejido 100% lana de oveja</p>
+          <div class="price">$25.000</div>
+        </div>
+      </div>
+      <div class="specs">
+        <strong>Card:</strong> Border-radius: 14px, Borde: 1px solid #F0EBE5, Sombra hover: 0 4px 20px rgba(0,0,0,0.08)<br>
+        <strong>Imagen:</strong> Height: 180px, Background: #FCF9F5<br>
+        <strong>Body padding:</strong> 16px<br>
+        <strong>Nombre vendedor:</strong> 12px, #B8864E, font-weight: 600<br>
+        <strong>Título producto:</strong> 15px, font-weight: 600<br>
+        <strong>Descripción:</strong> 13px, color #6B6B6B, max 2 líneas (clamp)<br>
+        <strong>Precio:</strong> 18px, font-weight: 700, color #E76F51<br>
+        <strong>Botón:</strong> Full-width en card, btn-sm<br>
+        <strong>Hover:</strong> translateY(-4px), sombra
+      </div>
+    </div>
+
+    <!-- Seller cards -->
+    <h3>4.3 Cards de Emprendedor</h3>
+    <div class="component" style="display:flex; gap:24px; align-items:flex-start;">
+      <div style="width:280px; border:1px solid #F0EBE5; border-radius:14px; overflow:hidden;">
+        <div style="height:80px; background:linear-gradient(135deg,#F0D5B8,#C8E6C9);"></div>
+        <div style="padding:0 20px 20px; margin-top:-30px;">
+          <div style="width:60px; height:60px; border-radius:50%; border:3px solid white; overflow:hidden; margin-bottom:10px;">
+            <img src="https://emprendedoresitinerantes.cl/wp-content/uploads/elementor/thumbs/PAR00537-scaled-r0ou4kfqg13p6jl5bekea61meukg5s9u6rd7npps9k.jpg" alt="Vilma" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+          <h4 style="font-size:17px; font-weight:600;">Vilma Arenas Díaz</h4>
+          <div style="font-size:12px; color:#B8864E; font-weight:500; margin-bottom:6px;">🍵 Alimentación</div>
+          <p style="font-size:12px; color:#6B6B6B; line-height:1.5;">Sales gourmet y tés artesanales</p>
+          <div style="display:flex; gap:8px; margin-top:10px;">
+            <button class="btn btn-whatsapp btn-sm" style="flex:1;">💬 WhatsApp</button>
+            <button class="btn btn-instagram btn-sm">📸</button>
+          </div>
+        </div>
+      </div>
+      <div class="specs">
+        <strong>Cover:</strong> Height: 80px, Gradient decorativo<br>
+        <strong>Avatar:</strong> 60x60px, Border-radius: 50%, Border: 3px white, margin-top: -30px<br>
+        <strong>Nombre:</strong> 17px, font-weight: 600<br>
+        <strong>Rubro:</strong> 12px, color #B8864E<br>
+        <strong>Descripción:</strong> 12px, color #6B6B6B<br>
+        <strong>Tags:</strong> 11px, padding 3px 10px, border-radius: 12px, background #FCF9F5<br>
+        <strong>Botones:</strong> Flex, gap: 8px, full-width WhatsApp + Instagram icono
+      </div>
+    </div>
+
+    <!-- Filters -->
+    <h3>4.4 Filtros y Búsqueda</h3>
+    <div class="component">
+      <div class="preview" style="display:flex; gap:12px; flex-wrap:wrap; align-items:center;">
+        <div style="flex:1; min-width:200px; display:flex; align-items:center; background:white; border:1.5px solid #E0D5CA; border-radius:10px; padding:0 12px;">
+          <span style="font-size:16px; color:#6B6B6B;">🔍</span>
+          <input type="text" placeholder="Buscar productos..." style="flex:1; padding:10px 8px; border:none; outline:none; font-size:13px; background:transparent;">
+        </div>
+        <select style="padding:10px 14px; border:1.5px solid #E0D5CA; border-radius:10px; font-size:13px; background:white;">
+          <option>Todas las categorías</option>
+        </select>
+      </div>
+      <div class="preview" style="margin-top:12px; display:flex; gap:8px; flex-wrap:wrap;">
+        <span style="padding:6px 16px; border-radius:20px; font-size:12px; border:1.5px solid #E0D5CA; background:#D4A373; color:white; font-weight:500;">🌟 Todos</span>
+        <span style="padding:6px 16px; border-radius:20px; font-size:12px; border:1.5px solid #E0D5CA; background:white; color:#2D2D2D;">🍵 Alimentación</span>
+      </div>
+      <div class="specs">
+        <strong>Search box:</strong> Border-radius: 10px, Borde: 1.5px solid #E0D5CA, Padding: 0 16px, Height: 44px<br>
+        <strong>Select:</strong> Padding: 12px 16px, Border-radius: 10px, Borde: 1.5px solid #E0D5CA<br>
+        <strong>Pills:</strong> Border-radius: 20px, Padding: 8px 20px, 13px font-size<br>
+        <strong>Pill active:</strong> Background #D4A373, Color blanco<br>
+        <strong>Pill inactive:</strong> Background blanco, Borde 1.5px solid #E0D5CA
+      </div>
+    </div>
+
+    <!-- Header -->
+    <h3>4.5 Header / Navegación</h3>
+    <div class="component">
+      <div style="display:flex; align-items:center; height:70px; padding:0 24px; border:1px solid #eee; border-radius:10px; gap:32px;">
+        <div style="display:flex; align-items:center; gap:8px; font-size:16px; font-weight:800;">EI Emprendedores Itinerantes</div>
+        <div style="display:flex; gap:20px;">
+          <span style="font-size:13px; color:#2D2D2D; font-weight:600; border-bottom:2px solid #D4A373;">Inicio</span>
+          <span style="font-size:13px; color:#6B6B6B;">Vitrina</span>
+          <span style="font-size:13px; color:#6B6B6B;">Emprendedores</span>
+        </div>
+      </div>
+      <div class="specs">
+        <strong>Altura:</strong> 70-80px<br>
+        <strong>Padding horizontal:</strong> 40px<br>
+        <strong>Logo:</strong> Font-weight: 800, Gap: 10px<br>
+        <strong>Nav links:</strong> Font-size: 14px, Font-weight: 500, Border-bottom: 2px transparent, activo: #D4A373<br>
+        <strong>Separación entre links:</strong> 30px
+      </div>
+    </div>
+
+    <!-- Profile header -->
+    <h3>4.6 Perfil de Emprendedor</h3>
+    <div class="component">
+      <div style="display:flex; gap:24px; padding:24px; background:#FAF5EE; border-radius:12px; align-items:center;">
+        <div style="width:80px; height:80px; border-radius:50%; overflow:hidden;">
+          <img src="https://emprendedoresitinerantes.cl/wp-content/uploads/elementor/thumbs/PAR00537-scaled-r0ou4kfqg13p6jl5bekea61meukg5s9u6rd7npps9k.jpg" alt="Emprendedor" style="width:100%;height:100%;object-fit:cover;">
+        </div>
+        <div>
+          <h4 style="font-size:22px; font-weight:700;">Nombre Emprendedor</h4>
+          <div style="font-size:14px; color:#B8864E; font-weight:500;">Rubro · Tienda</div>
+          <div style="display:flex; gap:16px; margin-top:8px; font-size:13px; color:#6B6B6B;">
+            <span>📍 Ubicación</span>
+            <span>📞 Teléfono</span>
+          </div>
+        </div>
+      </div>
+      <div class="specs">
+        <strong>Avatar:</strong> 120x120px (full), 80x80px (compact), Border-radius: 50%<br>
+        <strong>Nombre:</strong> 28px font-size, font-weight: 700<br>
+        <strong>Subtítulo:</strong> 16px, color #B8864E<br>
+        <strong>Bio:</strong> 14px, color #6B6B6B, line-height: 1.6<br>
+        <strong>Detalles:</strong> Flex con gap 20px, 13px font-size<br>
+        <strong>Padding sección:</strong> 40px
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== 5. IMAGES & ICONS ===== -->
+  <div class="section">
+    <h2>5. Imágenes e Iconos</h2>
+    
+    <h3>5.1 Imágenes de producto</h3>
+    <table>
+      <tr><th>Especificación</th><th>Valor</th></tr>
+      <tr><td>Tamaño en card de producto</td><td>180px de alto, ancho flexible (proporción 1:1)</td></tr>
+      <tr><td>Tamaño en detalle de producto</td><td>400x400px (mínimo)</td></tr>
+      <tr><td>Tamaño en galería de detalle</td><td>80x80px (thumbnails)</td></tr>
+      <tr><td>Formato</td><td>JPG para fotografías, PNG para gráficos</td></tr>
+      <tr><td>Borde</td><td>Border-radius: 14px (cards), 16px (detalle)</td></tr>
+      <tr><td>Placeholder</td><td>Emojis representativos del producto (🧶💎🍵)</td></tr>
+    </table>
+
+    <h3 style="margin-top:24px;">5.2 Imágenes de emprendedor (avatar)</h3>
+    <table>
+      <tr><th>Especificación</th><th>Valor</th></tr>
+      <tr><td>Tamaño en card de emprendedor</td><td>60x60px</td></tr>
+      <tr><td>Tamaño en perfil completo</td><td>120x120px</td></tr>
+      <tr><td>Forma</td><td>Círculo perfecto (border-radius: 50%)</td></tr>
+      <tr><td>Borde</td><td>3px solid white (para cards con cover)</td></tr>
+      <tr><td>Placeholder</td><td>Emoji representativo del rubro (🧑‍🍳🖌️👗)</td></tr>
+    </table>
+
+    <h3 style="margin-top:24px;">5.3 Iconos</h3>
+    <table>
+      <tr><th>Tipo</th><th>Tamaño</th><th>Estilo</th></tr>
+      <tr><td>Iconos de navegación (lupa, carrito)</td><td>18-20px</td><td>Emoji / SVG lineal</td></tr>
+      <tr><td>Iconos en botones (WhatsApp, Instagram)</td><td>14-16px</td><td>Emoji o logo nativo</td></tr>
+      <tr><td>Iconos de categoría</td><td>36px (en homepage), 18px (en pills)</td><td>Emoji representativo</td></tr>
+      <tr><td>Iconos de contacto (📍📞✉️)</td><td>16-18px</td><td>Emoji, color inherit</td></tr>
+      <tr><td>Iconos en perfil (ubicación, teléfono)</td><td>14px</td><td>Emoji alineado con texto</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== 6. LAYOUT ===== -->
+  <div class="section">
+    <h2>6. Especificaciones de Layout</h2>
+    
+    <table>
+      <tr><th>Elemento</th><th>Especificación</th></tr>
+      <tr><td>Ancho máximo del contenedor</td><td>1280px</td></tr>
+      <tr><td>Número de columnas en grid de productos</td><td>4 columnas (desktop), 3 (tablet), 2 (móvil)</td></tr>
+      <tr><td>Número de columnas en grid de emprendedores</td><td>3 columnas (desktop), 2 (tablet), 1 (móvil)</td></tr>
+      <tr><td>Gap en grids</td><td>24px</td></tr>
+      <tr><td>Altura del header</td><td>80px</td></tr>
+      <tr><td>Padding de secciones (vertical)</td><td>60px</td></tr>
+      <tr><td>Padding lateral del contenido</td><td>40px</td></tr>
+      <tr><td>Borde redondeado en cards</td><td>14px</td></tr>
+      <tr><td>Borde redondeado en botones</td><td>30px (pill)</td></tr>
+      <tr><td>Sombra de cards en hover</td><td>0 4px 20px rgba(0,0,0,0.08)</td></tr>
+      <tr><td>Transform en hover de cards</td><td>translateY(-4px)</td></tr>
+    </table>
+  </div>
+
+  <!-- ===== 7. CONSISTENCY ===== -->
+  <div class="section">
+    <h2>7. Consistencia entre Interfaces</h2>
+    <p class="subtitle">La propuesta de mejora mantiene consistencia visual en todas las pantallas del mockup.</p>
+    
+    <table>
+      <tr><th>Elemento consistente</th><th>Evidencia</th></tr>
+      <tr><td>Header idéntico en todas las pantallas</td><td>Mismo logo, navegación y acciones en Homepage, Vitrina, Emprendedores y Perfil</td></tr>
+      <tr><td>Misma paleta de colores</td><td>#D4A373 como color primario en botones, hover, elementos activos en todas las pantallas</td></tr>
+      <tr><td>Misma jerarquía tipográfica</td><td>H1 (44px), H2 (28px), H3 (17px), Body (14px) consistentes en todo el mockup</td></tr>
+      <tr><td>Mismo espaciado entre elementos</td><td>Gap de 24px en grids, 16px en cards, 40px en contenedores en todas las pantallas</td></tr>
+      <tr><td>Mismo estilo de botones</td><td>Borde redondeado pill (30px), mismo padding, mismas variantes (primary, secondary, WhatsApp, Instagram)</td></tr>
+      <tr><td>Mismo estilo de cards</td><td>Misma sombra, border-radius, hover effect en cards de producto y de emprendedor</td></tr>
+      <tr><td>Footer idéntico</td><td>Mismo footer en todas las pantallas con información de contacto y enlaces</td></tr>
+      <tr><td>Iconos con misma proporción</td><td>Emojis usados consistentemente para categorías, contacto y acciones</td></tr>
+    </table>
+  </div>
+
+  <div style="text-align:center; color:#888; font-size:13px; padding:40px 0 20px;">
+    Guía de Estilo · Emprendedores Itinerantes · Propuesta de Mejora · Evaluación 2 Diseño UX · IPLACEX 2025
+  </div>
+
+</div>
+</body>
+</html>

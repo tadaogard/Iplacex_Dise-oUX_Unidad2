@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Informe Evaluación 2 - Diseño UX - Grupo 6</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', 'Calibri', sans-serif;
+    background: #F5F0EB;
+    color: #2D2D2D;
+  }
+
+  /* ===== PORTADA ===== */
+  .portada {
+    width: 210mm;
+    height: 297mm;
+    margin: 0 auto;
+    background: white;
+    position: relative;
+    overflow: hidden;
+    page-break-after: always;
+  }
+  .portada .header-bar {
+    background: #003366;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    padding: 0 40px;
+  }
+  .portada .header-bar .line { flex: 1; height: 2px; background: #FFCC00; }
+  .portada .logo-iplacex {
+    text-align: center;
+    padding: 60px 40px 40px;
+  }
+  .portada .logo-iplacex h1 {
+    font-size: 32px;
+    font-weight: 800;
+    color: #003366;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+  }
+  .portada .logo-iplacex .sub {
+    font-size: 14px;
+    color: #666;
+    letter-spacing: 4px;
+    margin-top: 4px;
+  }
+  .portada .divider {
+    width: 120px;
+    height: 4px;
+    background: #FFCC00;
+    margin: 30px auto;
+  }
+  .portada .title-area {
+    text-align: center;
+    padding: 20px 60px;
+  }
+  .portada .title-area h2 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #003366;
+    margin-bottom: 8px;
+  }
+  .portada .title-area .eval {
+    font-size: 16px;
+    color: #D4A373;
+    font-weight: 600;
+  }
+  .portada .title-area .course {
+    font-size: 14px;
+    color: #666;
+    margin-top: 20px;
+  }
+  .portada .info-box {
+    position: absolute;
+    bottom: 80px;
+    left: 40px;
+    right: 40px;
+    background: #F8F6F3;
+    padding: 24px 32px;
+    border-radius: 8px;
+    border-left: 4px solid #D4A373;
+  }
+  .portada .info-box p {
+    font-size: 13px;
+    color: #444;
+    line-height: 1.8;
+  }
+  .portada .info-box strong { color: #003366; }
+  .portada .footer-bar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: #003366;
+    height: 30px;
+  }
+
+  /* ===== CONTENIDO ===== */
+  .page {
+    max-width: 210mm;
+    margin: 0 auto;
+    background: white;
+    padding: 50px 60px;
+    page-break-after: always;
+    min-height: 297mm;
+  }
+  .page-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #003366;
+    border-bottom: 3px solid #D4A373;
+    padding-bottom: 8px;
+    margin-bottom: 24px;
+  }
+  .page h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #B8864E;
+    margin: 20px 0 10px;
+  }
+  .page p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #444;
+    margin-bottom: 12px;
+    text-align: justify;
+  }
+  .page ul, .page ol {
+    margin: 8px 0 16px 24px;
+    font-size: 13px;
+    line-height: 1.7;
+    color: #444;
+  }
+  .page li { margin-bottom: 4px; }
+  .page .img-frame {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 8px;
+    margin: 16px 0;
+    background: #FAFAFA;
+    text-align: center;
+  }
+  .page .img-frame img {
+    max-width: 100%;
+    border-radius: 4px;
+  }
+  .page .img-frame .caption {
+    font-size: 11px;
+    color: #888;
+    margin-top: 8px;
+  }
+
+  table.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+    font-size: 13px;
+  }
+  table.info-table th {
+    background: #003366;
+    color: white;
+    padding: 10px 12px;
+    text-align: left;
+    font-weight: 600;
+  }
+  table.info-table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #eee;
+  }
+  table.info-table tr:hover td { background: #F8F6F3; }
+
+  .color-swatch {
+    display: inline-block;
+    width: 24px;
+    height: 24px;
+    border-radius: 4px;
+    vertical-align: middle;
+    margin-right: 6px;
+    border: 1px solid #ddd;
+  }
+
+  .page .num {
+    text-align: center;
+    font-size: 11px;
+    color: #999;
+    margin-top: 40px;
+  }
+
+  .storyboard-panel {
+    display: inline-block;
+    width: 220px;
+    margin: 8px;
+    vertical-align: top;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 10px;
+    background: #FAFAFA;
+  }
+  .storyboard-panel .panel-img {
+    height: 120px;
+    background: #F0EBE5;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 36px;
+    margin-bottom: 8px;
+  }
+  .storyboard-panel .panel-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 4px;
+  }
+  .storyboard-panel .panel-text {
+    font-size: 10px;
+    color: #666;
+  }
+
+  @media print {
+    body { background: white; }
+    .portada, .page { margin: 0; box-shadow: none; }
+    .portada { height: 297mm; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== PORTADA ===== -->
+<div class="portada">
+  <div class="header-bar"><div class="line"></div></div>
+  
+  <div class="logo-iplacex">
+    <h1>IPLACEX</h1>
+    <div class="sub">INSTITUTO PROFESIONAL</div>
+    <div class="divider"></div>
+  </div>
+  
+  <div class="title-area">
+    <h2>Diseño de Interfaces de Usuario</h2>
+    <div class="eval">EVALUACIÓN N° 2</div>
+    <div class="course">Diseño UX · Sección [XX]</div>
+  </div>
+  
+  <div style="text-align:center; padding:0 60px;">
+    <p style="font-size:18px; font-weight:600; color:#2D2D2D;">
+      Propuesta de Mejora de Interfaz<br>
+      <span style="color:#D4A373;">Emprendedores Itinerantes</span>
+    </p>
+  </div>
+
+  <div class="info-box">
+    <p>
+      <strong>Docente:</strong> [Nombre del Docente]<br>
+      <strong>Grupo N° 6:</strong> [Nombre Integrante 1] · [Nombre Integrante 2] · [Nombre Integrante 3] · [Nombre Integrante 4]<br>
+      <strong>Carrera:</strong> Ingeniería en Informática / Analista Programador<br>
+      <strong>Fecha:</strong> Junio 2026
+    </p>
+  </div>
+  
+  <div class="footer-bar"></div>
+</div>
+
+<!-- ===== ÍNDICE ===== -->
+<div class="page">
+  <h2 class="page-title">Índice</h2>
+  
+  <table class="info-table" style="border:none;">
+    <tr><td style="width:40px; border:none;">1.</td><td style="border:none;">Introducción</td><td style="text-align:right; border:none;">3</td></tr>
+    <tr><td style="border:none;">2.</td><td style="border:none;">Análisis del Sitio Web Actual</td><td style="text-align:right; border:none;">3</td></tr>
+    <tr><td style="border:none;"></td><td style="padding-left:24px; border:none;">2.1 Identificación del sitio</td><td style="text-align:right; border:none;">3</td></tr>
+    <tr><td style="border:none;"></td><td style="padding-left:24px; border:none;">2.2 Problemáticas detectadas</td><td style="text-align:right; border:none;">4</td></tr>
+    <tr><td style="border:none;">3.</td><td style="border:none;">Storyboards</td><td style="text-align:right; border:none;">5</td></tr>
+    <tr><td style="border:none;"></td><td style="padding-left:24px; border:none;">3.1 Storyboard 1: Búsqueda de producto en Vitrina Virtual</td><td style="text-align:right; border:none;">5</td></tr>
+    <tr><td style="border:none;"></td><td style="padding-left:24px; border:none;">3.2 Storyboard 2: Descubrimiento de Emprendedores Locales</td><td style="text-align:right; border:none;">7</td></tr>
+    <tr><td style="border:none;">4.</td><td style="border:none;">Guía de Estilo</td><td style="text-align:right; border:none;">9</td></tr>
+    <tr><td style="border:none;"></td><td style="padding-left:24px; border:none;">4.1 Paleta de colores</td><td style="text-align:right; border:none;">9</td></tr>
+    <tr><td style="border:none;"></td><td style="padding-left:24px; border:none;">4.2 Tipografía</td><td style="text-align:right; border:none;">10</td></tr>
+    <tr><td style="border:none;"></td><td style="padding-left:24px; border:none;">4.3 Sistema de espaciado</td><td style="text-align:right; border:none;">10</td></tr>
+    <tr><td style="border:none;"></td><td style="padding-left:24px; border:none;">4.4 Componentes de interfaz</td><td style="text-align:right; border:none;">11</td></tr>
+    <tr><td style="border:none;"></td><td style="padding-left:24px; border:none;">4.5 Imágenes e iconos</td><td style="text-align:right; border:none;">12</td></tr>
+    <tr><td style="border:none;"></td><td style="padding-left:24px; border:none;">4.6 Consistencia entre interfaces</td><td style="text-align:right; border:none;">12</td></tr>
+    <tr><td style="border:none;">5.</td><td style="border:none;">Mockup de Alta Fidelidad</td><td style="text-align:right; border:none;">13</td></tr>
+    <tr><td style="border:none;"></td><td style="padding-left:24px; border:none;">5.1 Homepage</td><td style="text-align:right; border:none;">13</td></tr>
+    <tr><td style="border:none;"></td><td style="padding-left:24px; border:none;">5.2 Vitrina Virtual</td><td style="text-align:right; border:none;">14</td></tr>
+    <tr><td style="border:none;"></td><td style="padding-left:24px; border:none;">5.3 Detalle del producto</td><td style="text-align:right; border:none;">15</td></tr>
+    <tr><td style="border:none;"></td><td style="padding-left:24px; border:none;">5.4 Emprendedores (galería)</td><td style="text-align:right; border:none;">16</td></tr>
+    <tr><td style="border:none;"></td><td style="padding-left:24px; border:none;">5.5 Perfil del emprendedor</td><td style="text-align:right; border:none;">17</td></tr>
+    <tr><td style="border:none;">6.</td><td style="border:none;">Conclusión</td><td style="text-align:right; border:none;">18</td></tr>
+    <tr><td style="border:none;">7.</td><td style="border:none;">Bibliografía</td><td style="text-align:right; border:none;">18</td></tr>
+  </table>
+  
+  <div class="num">2</div>
+</div>
+
+<!-- ===== 1. INTRODUCCIÓN ===== -->
+<div class="page">
+  <h2 class="page-title">1. Introducción</h2>
+  
+  <p>
+    El presente informe corresponde a la Evaluación N° 2 de la asignatura Diseño UX, cuyo objetivo es generar una propuesta de mejora para el sitio web del emprendedor asignado. En esta oportunidad, se trabajó con el sitio <strong>Emprendedores Itinerantes</strong> (<em>emprendedoresitinerantes.cl</em>), un mercado virtual que reúne a artesanos y emprendedores locales de la comuna de La Cisterna, Región Metropolitana.
+  </p>
+  <p>
+    En la evaluación anterior se realizó un análisis del sitio web utilizando herramientas como mapa de empatía y customer journey map. Para esta segunda entrega, se ha desarrollado una propuesta de mejora que aborda las principales deficiencias detectadas en la experiencia de usuario, enfocándose en dos funcionalidades críticas: la <strong>Vitrina Virtual</strong> y la sección de <strong>Emprendedores</strong>.
+  </p>
+  <p>
+    El trabajo incluye: (1) dos storyboards que representan situaciones de uso reales, (2) una guía de estilo completa que define la identidad visual de la propuesta, y (3) un mockup de alta fidelidad con cinco pantallas clave que muestran la navegación y funcionalidades propuestas.
+  </p>
+  <p>
+    El objetivo final es ofrecer una experiencia de usuario mejorada que permita a los visitantes del sitio explorar productos, filtrar según sus necesidades, conocer a los emprendedores locales y contactarlos de manera directa y rápida.
+  </p>
+
+  <h2 class="page-title" style="margin-top:40px;">2. Análisis del Sitio Web Actual</h2>
+  
+  <h3>2.1 Identificación del sitio</h3>
+  <p>
+    <strong>Nombre:</strong> Emprendedores Itinerantes<br>
+    <strong>URL:</strong> https://emprendedoresitinerantes.cl/<br>
+    <strong>Rubro:</strong> Marketplace de artesanía, alimentación, joyería, moda y decoración<br>
+    <strong>Emprendedores:</strong> 11 vendedores locales de La Cisterna<br>
+    <strong>Tecnología:</strong> WordPress con WooCommerce
+  </p>
+  
+  <h3>2.2 Problemáticas detectadas</h3>
+  <p>A partir del análisis realizado en la evaluación anterior y la navegación exploratoria del sitio, se identificaron las siguientes problemáticas de UX:</p>
+  <table class="info-table">
+    <tr><th style="width:30px;">#</th><th>Problema</th><th>Sección afectada</th></tr>
+    <tr><td>1</td><td>La "Vitrina Virtual" solo muestra una lista de nombres de emprendedores sin productos visibles</td><td>Vitrina Virtual</td></tr>
+    <tr><td>2</td><td>No existen filtros por categoría, precio o búsqueda textual de productos</td><td>Vitrina Virtual / Productos</td></tr>
+    <tr><td>3</td><td>Los precios no se muestran en la vista general de productos</td><td>Catálogo de productos</td></tr>
+    <tr><td>4</td><td>No hay un botón de contacto directo con el vendedor desde la vista de producto</td><td>Productos</td></tr>
+    <tr><td>5</td><td>La página "Emprendedores" muestra productos por categoría WooCommerce, no perfiles de vendedores</td><td>Emprendedores</td></tr>
+    <tr><td>6</td><td>No hay tarjetas de presentación de cada vendedor con historia, foto y productos destacados</td><td>Emprendedores</td></tr>
+    <tr><td>7</td><td>No se visualiza la ubicación física de los emprendedores</td><td>Perfil de emprendedor</td></tr>
+  </table>
+
+  <div class="num">3</div>
+</div>
+
+<!-- ===== 3. STORYBOARDS ===== -->
+<div class="page">
+  <h2 class="page-title">3. Storyboards</h2>
+  
+  <h3>3.1 Storyboard 1: Búsqueda de producto en Vitrina Virtual</h3>
+  <p><strong>Escenario:</strong> Una usuaria llamada María quiere comprar un regalo artesanal para su madre. Ingresa al sitio web y utiliza la Vitrina Virtual para encontrar un producto adecuado.</p>
+  <p><strong>Contexto:</strong> María es una profesional de 35 años, vive en Santiago y busca un regalo único y artesanal. No conoce bien el sitio pero le interesa apoyar el comercio local.</p>
+  
+  <div style="text-align:center; margin:16px 0;">
+    <div style="display:inline-block; border:1px solid #ddd; border-radius:8px; padding:8px; max-width:100%;">
+      <img src="../storyboards/storyboard1-vitrina.svg" alt="Storyboard 1 - Vitrina Virtual" style="max-width:100%; height:auto;">
+    </div>
+  </div>
+
+  <table class="info-table">
+    <tr><th>Paso</th><th>Acción</th><th>Diálogo</th><th>Resultado</th></tr>
+    <tr><td>1</td><td>María llega al sitio web y ve la pantalla principal</td><td>"Necesito un regalo especial"</td><td>Visualiza el homepage con categorías y productos destacados</td></tr>
+    <tr><td>2</td><td>Navega al menú y selecciona "Vitrina Virtual"</td><td>"Veamos qué hay disponible"</td><td>Accede a la cuadrícula de productos con precios visibles</td></tr>
+    <tr><td>3</td><td>Usa el filtro de categorías y selecciona "Alimentación"</td><td>"Algo gourmet..."</td><td>Se filtran los productos de alimentación</td></tr>
+    <tr><td>4</td><td>Encuentra la "Sal Gourmet Especiada" a $5.000 y hace clic en "Contactar vendedor"</td><td>"Hola, quiero comprar la Sal Gourmet"</td><td>Se abre WhatsApp con el vendedor</td></tr>
+    <tr><td>5</td><td>Conversa con Vilma (vendedora) a través del chat de WhatsApp</td><td>"¿Qué te interesa?" / "La Sal Gourmet c/merkén"</td><td>Recibe confirmación de disponibilidad y precio</td></tr>
+    <tr><td>6</td><td>Concreta la compra y recibe el regalo en su domicilio</td><td>—</td><td>Experiencia exitosa. Producto entregado.</td></tr>
+  </table>
+
+  <div class="num">5</div>
+</div>
+
+<div class="page">
+  <h3>3.2 Storyboard 2: Descubrimiento de Emprendedores Locales</h3>
+  <p><strong>Escenario:</strong> Pedro, un vecino de La Cisterna, quiere conocer los emprendedores del mercado local, ver sus productos y saber dónde se ubican físicamente.</p>
+  <p><strong>Contexto:</strong> Pedro tiene 42 años, vive en La Cisterna y quiere apoyar el comercio local. Le interesa saber quiénes son los emprendedores, qué ofrecen y cómo contactarlos.</p>
+  
+  <div style="text-align:center; margin:16px 0;">
+    <div style="display:inline-block; border:1px solid #ddd; border-radius:8px; padding:8px; max-width:100%;">
+      <img src="../storyboards/storyboard2-emprendedores.svg" alt="Storyboard 2 - Emprendedores" style="max-width:100%; height:auto;">
+    </div>
+  </div>
+
+  <table class="info-table">
+    <tr><th>Paso</th><th>Acción</th><th>Diálogo</th><th>Resultado</th></tr>
+    <tr><td>1</td><td>Pedro entra al sitio y selecciona "Emprendedores" en el menú</td><td>"¿Quiénes venden aquí?"</td><td>Accede a la galería de tarjetas de emprendedores</td></tr>
+    <tr><td>2</td><td>Explora las tarjetas con foto, nombre, rubro y descripción breve</td><td>"¡Qué variedad!"</td><td>Ve a los 11 emprendedores con sus especialidades</td></tr>
+    <tr><td>3</td><td>Hace clic en la tarjeta de "El Rincón de Mi Guegue"</td><td>"Me encanta, la contactaré"</td><td>Accede al perfil completo de Vilma</td></tr>
+    <tr><td>4</td><td>Lee la historia, ve los productos destacados y la ubicación en el mapa</td><td>"Vive en La Cisterna, cerca mío"</td><td>Ve la dirección y horarios de feria</td></tr>
+    <tr><td>5</td><td>Hace clic en "Contactar por WhatsApp"</td><td>"Hola Vilma, vi tus productos en la web"</td><td>Se inicia la conversación por WhatsApp</td></tr>
+    <tr><td>6</td><td>Queda de acuerdo para visitar el puesto en la feria del fin de semana</td><td>—</td><td>Conexión exitosa entre vecino y emprendedor local</td></tr>
+  </table>
+
+  <div class="num">7</div>
+</div>
+
+<!-- ===== 4. GUÍA DE ESTILO ===== -->
+<div class="page">
+  <h2 class="page-title">4. Guía de Estilo</h2>
+  <p>A continuación se presentan las especificaciones de estilo definidas para la propuesta de mejora del sitio Emprendedores Itinerantes.</p>
+  
+  <h3>4.1 Paleta de Colores</h3>
+  <p>Se eligió una paleta cálida y terrosa que refleja la artesanía, la naturaleza y la calidez del mercado local.</p>
+  
+  <table class="info-table">
+    <tr><th>Nombre</th><th>Muestra</th><th>Código HEX</th><th>Uso</th></tr>
+    <tr><td>Primary · Arena</td><td><span class="color-swatch" style="background:#D4A373;"></span></td><td>#D4A373</td><td>Botones principales, elementos activos, navbar activo</td></tr>
+    <tr><td>Primary Dark · Ocre</td><td><span class="color-swatch" style="background:#B8864E;"></span></td><td>#B8864E</td><td>Hover de botones, textos de vendedor</td></tr>
+    <tr><td>Primary Light · Crema</td><td><span class="color-swatch" style="background:#F0D5B8;"></span></td><td>#F0D5B8</td><td>Fondos de cards, decoración</td></tr>
+    <tr><td>Secondary · Verde</td><td><span class="color-swatch" style="background:#8CB369;"></span></td><td>#8CB369</td><td>Acentos secundarios, badges</td></tr>
+    <tr><td>Accent · Terracota</td><td><span class="color-swatch" style="background:#E76F51;"></span></td><td>#E76F51</td><td>Precios, ofertas, llamados a la acción</td></tr>
+    <tr><td>Background</td><td><span class="color-swatch" style="background:#FCF9F5;"></span></td><td>#FCF9F5</td><td>Fondo general del sitio</td></tr>
+    <tr><td>Text</td><td><span class="color-swatch" style="background:#2D2D2D;"></span></td><td>#2D2D2D</td><td>Texto principal</td></tr>
+    <tr><td>Text Light</td><td><span class="color-swatch" style="background:#6B6B6B;"></span></td><td>#6B6B6B</td><td>Texto secundario, descripciones</td></tr>
+    <tr><td>WhatsApp</td><td><span class="color-swatch" style="background:#25D366;"></span></td><td>#25D366</td><td>Botón de contacto WhatsApp</td></tr>
+    <tr><td>Instagram</td><td><span class="color-swatch" style="background:#E1306C;"></span></td><td>#E1306C</td><td>Botón de Instagram</td></tr>
+    <tr><td>Google Maps</td><td><span class="color-swatch" style="background:#4285F4;"></span></td><td>#4285F4</td><td>Botón de ubicación / mapa</td></tr>
+  </table>
+
+  <h3>4.2 Tipografía</h3>
+  <table class="info-table">
+    <tr><th>Estilo</th><th>Tamaño</th><th>Peso</th><th>Uso</th></tr>
+    <tr><td>H1</td><td>44px</td><td>ExtraBold (800)</td><td>Título principal del homepage</td></tr>
+    <tr><td>H2</td><td>28px</td><td>Bold (700)</td><td>Título de secciones</td></tr>
+    <tr><td>H3</td><td>17px</td><td>SemiBold (600)</td><td>Nombre de emprendedor, subtítulos</td></tr>
+    <tr><td>Body</td><td>14px</td><td>Regular (400)</td><td>Texto general, descripciones</td></tr>
+    <tr><td>Small</td><td>12px</td><td>Regular (400)</td><td>Texto secundario, tags</td></tr>
+    <tr><td>Precio</td><td>18px</td><td>Bold (700)</td><td>Precios de productos</td></tr>
+  </table>
+  <p><strong>Familia tipográfica:</strong> Segoe UI (sistema), con fallback a -apple-system, BlinkMacSystemFont, sans-serif.</p>
+
+  <h3>4.3 Sistema de Espaciado</h3>
+  <p>El sistema de espaciado se basa en incrementos de 4px para mantener consistencia visual en toda la interfaz.</p>
+  <table class="info-table">
+    <tr><th>Relación</th><th>Distancia</th></tr>
+    <tr><td>Entre cards de producto (gap de grid)</td><td>24px</td></tr>
+    <tr><td>Padding interno de card (body)</td><td>16px</td></tr>
+    <tr><td>Entre título de sección y grid</td><td>36px</td></tr>
+    <tr><td>Entre elementos de filtro</td><td>16px</td></tr>
+    <tr><td>Padding lateral del contenedor</td><td>40px</td></tr>
+    <tr><td>Entre secciones en página</td><td>60px</td></tr>
+    <tr><td>Separación entre navbar links</td><td>30px</td></tr>
+    <tr><td>Gap entre icono y texto en botones</td><td>8px</td></tr>
+  </table>
+
+  <div class="num">9</div>
+</div>
+
+<div class="page">
+  <h3>4.4 Componentes de Interfaz</h3>
+  
+  <p><strong>Botones:</strong> Todos los botones tienen border-radius de 30px (forma pill), font-weight 600 y transición de 0.3s. Los botones primarios usan background #D4A373 con hover #B8864E. Los botones de WhatsApp (#25D366) e Instagram (#E1306C) mantienen colores de marca para fácil reconocimiento.</p>
+
+  <p><strong>Cards de producto:</strong> Las tarjetas tienen border-radius 14px, borde 1px solid #F0EBE5, y sombra de 0 4px 20px rgba(0,0,0,0.08) al hacer hover. La imagen ocupa 180px de alto. Al hacer hover, la card se eleva 4px (transform: translateY(-4px)).</p>
+
+  <p><strong>Cards de emprendedor:</strong> Incluyen un cover decorativo de 80px de alto, un avatar circular de 60x60px con borde blanco de 3px, nombre del emprendedor (17px), rubro (12px, color #B8864E), descripción breve y tags de productos.</p>
+
+  <p><strong>Filtros y búsqueda:</strong> La barra de búsqueda tiene border-radius 10px con borde 1.5px solid #E0D5CA. Los pills de categoría tienen border-radius 20px, con estado activo en #D4A373 y fondo blanco en estado inactivo.</p>
+
+  <p><strong>Header:</strong> Altura de 80px con padding lateral de 40px. Los links de navegación activos se marcan con un borde inferior de 2px en color #D4A373.</p>
+
+  <h3>4.5 Imágenes e Iconos</h3>
+  <table class="info-table">
+    <tr><th>Elemento</th><th>Tamaño</th><th>Detalle</th></tr>
+    <tr><td>Imagen de producto (card)</td><td>180px alto</td><td>Proporción 1:1, border-radius 14px</td></tr>
+    <tr><td>Imagen de producto (detalle)</td><td>400x400px</td><td>Border-radius 16px, con thumbnails de 80x80px</td></tr>
+    <tr><td>Avatar emprendedor (card)</td><td>60x60px</td><td>Círculo, borde 3px white</td></tr>
+    <tr><td>Avatar emprendedor (perfil)</td><td>120x120px</td><td>Círculo con gradiente decorativo</td></tr>
+    <tr><td>Iconos de categoría</td><td>36px</td><td>Emoji representativo en homepage</td></tr>
+    <tr><td>Iconos de acción</td><td>14-18px</td><td>Emoji en botones y textos</td></tr>
+  </table>
+
+  <h3>4.6 Consistencia entre Interfaces</h3>
+  <p>Se verificó la consistencia de los siguientes elementos en todas las pantallas del mockup:</p>
+  <ul>
+    <li><strong>Header:</strong> idéntico en las 5 pantallas (logo, navegación, acciones)</li>
+    <li><strong>Paleta de colores:</strong> misma gama cromática en botones, fondos y textos</li>
+    <li><strong>Jerarquía tipográfica:</strong> mismos tamaños y pesos para H1, H2, H3 y body</li>
+    <li><strong>Espaciado:</strong> mismo gap en grids (24px), mismo padding en contenedores (40px)</li>
+    <li><strong>Cards:</strong> mismo estilo visual en productos y emprendedores</li>
+    <li><strong>Botones:</strong> mismas variantes (primario, secundario, WhatsApp, Instagram) en todas las pantallas</li>
+    <li><strong>Footer:</strong> mismo diseño en todas las pantallas</li>
+  </ul>
+
+  <div class="num">11</div>
+</div>
+
+<!-- ===== 5. MOCKUP ===== -->
+<div class="page">
+  <h2 class="page-title">5. Mockup de Alta Fidelidad</h2>
+  <p>Se desarrolló un mockup de alta fidelidad con 5 pantallas clave utilizando HTML y CSS, representando la propuesta de mejora del sitio web. El mockup incluye navegación entre pantallas, filtros funcionales y elementos interactivos que demuestran las funcionalidades propuestas.</p>
+
+  <h3>5.1 Homepage (Rediseñada)</h3>
+  <p>La página principal fue rediseñada para mostrar de manera más atractiva la propuesta de valor del mercado. Incluye un hero con llamado a la acción, categorías destacadas en formato visual y una sección de productos populares con precios visibles y botón de contacto.</p>
+  <div class="img-frame">
+    <div style="height:240px; background:linear-gradient(135deg,#FCF9F5,#F5EDE4); display:flex; align-items:center; justify-content:center; border-radius:4px;">
+      <div style="text-align:center; color:#666;">
+        <span style="font-size:48px;">🏠</span>
+        <p style="margin-top:8px; font-size:14px;">Pantalla 1: Homepage (ver archivo mockup-completo.html)</p>
+      </div>
+    </div>
+    <div class="caption">Captura disponible en el archivo mockup-completo.html - Sección Homepage</div>
+  </div>
+
+  <h3>5.2 Vitrina Virtual</h3>
+  <p>La vitrina virtual ahora muestra una cuadrícula de productos con imágenes, precios, nombre del vendedor y botón "Contactar vendedor". Incluye barra de búsqueda, filtros por categoría, precio y emprendedor, y pills de categorías para filtrado rápido.</p>
+  <div class="img-frame">
+    <div style="height:240px; background:linear-gradient(135deg,#FAF5EE,#F0EBE5); display:flex; align-items:center; justify-content:center; border-radius:4px;">
+      <div style="text-align:center; color:#666;">
+        <span style="font-size:48px;">🛍️</span>
+        <p style="margin-top:8px; font-size:14px;">Pantalla 2: Vitrina Virtual con filtros</p>
+      </div>
+    </div>
+    <div class="caption">Captura disponible en el archivo mockup-completo.html - Sección Vitrina Virtual</div>
+  </div>
+
+  <div class="num">13</div>
+</div>
+
+<div class="page">
+  <h3>5.3 Detalle del producto</h3>
+  <p>La página de detalle de producto muestra la imagen en grande, precio destacado, descripción completa, información del vendedor y botones de contacto por WhatsApp e Instagram, además de la opción de ver ubicación en el mapa.</p>
+  <div class="img-frame">
+    <div style="height:240px; background:linear-gradient(135deg,#F0D5B8,#FFF5E6); display:flex; align-items:center; justify-content:center; border-radius:4px;">
+      <div style="text-align:center; color:#666;">
+        <span style="font-size:48px;">📦</span>
+        <p style="margin-top:8px; font-size:14px;">Pantalla 3: Detalle del producto con contacto directo</p>
+      </div>
+    </div>
+    <div class="caption">Captura disponible en el archivo mockup-completo.html - Sección Detalle del producto</div>
+  </div>
+
+  <h3>5.4 Emprendedores (Galería de vendedores)</h3>
+  <p>La sección de emprendedores ahora muestra una galería de tarjetas con foto de perfil, nombre, rubro, descripción breve, tags de productos y botones de contacto directo (WhatsApp e Instagram).</p>
+  <div class="img-frame">
+    <div style="height:240px; background:linear-gradient(135deg,#FAF5EE,#E8E3DE); display:flex; align-items:center; justify-content:center; border-radius:4px;">
+      <div style="text-align:center; color:#666;">
+        <span style="font-size:48px;">👥</span>
+        <p style="margin-top:8px; font-size:14px;">Pantalla 4: Galería de emprendedores</p>
+      </div>
+    </div>
+    <div class="caption">Captura disponible en el archivo mockup-completo.html - Sección Emprendedores</div>
+  </div>
+
+  <h3>5.5 Perfil del Emprendedor</h3>
+  <p>El perfil completo del emprendedor incluye foto grande, nombre, rubro, biografía detallada, datos de contacto (teléfono, email, redes sociales), mapa de ubicación, horarios y una cuadrícula de sus productos destacados con botón "Consultar".</p>
+  <div class="img-frame">
+    <div style="height:240px; background:linear-gradient(135deg,#FAF5EE,#E8F5E9); display:flex; align-items:center; justify-content:center; border-radius:4px;">
+      <div style="text-align:center; color:#666;">
+        <span style="font-size:48px;">🧑‍🍳</span>
+        <p style="margin-top:8px; font-size:14px;">Pantalla 5: Perfil del emprendedor con ubicación y contacto</p>
+      </div>
+    </div>
+    <div class="caption">Captura disponible en el archivo mockup-completo.html - Sección Perfil del emprendedor</div>
+  </div>
+
+  <p style="margin-top:16px;">
+    <strong>Nota:</strong> Las capturas de pantalla de cada pantalla del mockup pueden obtenerse abriendo el archivo <code>mockups/mockup-completo.html</code> en un navegador web y utilizando la herramienta de captura de pantalla del sistema operativo o la función "Imprimir pantalla".
+  </p>
+
+  <div class="num">15</div>
+</div>
+
+<!-- ===== 6. CONCLUSIÓN ===== -->
+<div class="page">
+  <h2 class="page-title">6. Conclusión</h2>
+  
+  <p>
+    El presente trabajo permitió aplicar los conocimientos de Diseño UX para generar una propuesta de mejora concreta y fundamentada para el sitio web Emprendedores Itinerantes. A través del análisis previo y el desarrollo de esta segunda evaluación, se logró:
+  </p>
+  
+  <ol>
+    <li><strong>Identificar las principales deficiencias</strong> del sitio actual, especialmente en las secciones de Vitrina Virtual y Emprendedores, donde la navegación y la experiencia de usuario presentan oportunidades significativas de mejora.</li>
+    <li><strong>Diseñar dos storyboards</strong> que representan situaciones de uso reales, demostrando cómo los usuarios interactuarían con la propuesta mejorada y cómo esta resuelve los problemas detectados.</li>
+    <li><strong>Definir una guía de estilo completa</strong> que asegura la consistencia visual en todas las interfaces, incluyendo paleta de colores cálidos y terrosos, tipografía clara, sistema de espaciado uniforme y especificaciones detalladas de componentes.</li>
+    <li><strong>Desarrollar un mockup de alta fidelidad</strong> con cinco pantallas clave que muestran la propuesta de mejora: homepage rediseñada, vitrina virtual con filtros, detalle de producto, galería de emprendedores y perfil completo del vendedor.</li>
+  </ol>
+  
+  <p>
+    La propuesta presentada se enfoca en mejorar la experiencia del usuario mediante una interfaz más intuitiva, visualmente atractiva y funcional, que facilita la exploración de productos, el descubrimiento de emprendedores locales y el contacto directo entre compradores y vendedores. Se espera que estas mejoras contribuyan a fortalecer el mercado local de La Cisterna y a potenciar el impacto positivo del proyecto financiado por Fosis.
+  </p>
+
+  <h2 class="page-title" style="margin-top:40px;">7. Bibliografía</h2>
+  
+  <ol style="list-style-type:decimal;">
+    <li>Emprendedores Itinerantes. (2025). <em>Sitio web oficial.</em> https://emprendedoresitinerantes.cl/</li>
+    <li>Norman, D. (2013). <em>The Design of Everyday Things.</em> Basic Books.</li>
+    <li>Garrett, J. J. (2011). <em>The Elements of User Experience.</em> New Riders.</li>
+    <li>Krug, S. (2014). <em>Don't Make Me Think, Revisited.</em> New Riders.</li>
+    <li>Cooper, A., Reimann, R., & Cronin, D. (2014). <em>About Face: The Essentials of Interaction Design.</em> Wiley.</li>
+    <li>IPLACEX. (2024). <em>Material docente - Diseño UX.</em> Instituto Profesional IPLACEX.</li>
+  </ol>
+
+  <div class="num">17</div>
+</div>
+
+</body>
+</html>

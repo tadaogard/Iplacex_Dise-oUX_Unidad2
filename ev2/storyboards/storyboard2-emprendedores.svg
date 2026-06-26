@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <rect width="1200" height="800" fill="#f5f0eb"/>
+  
+  <!-- Title -->
+  <text x="600" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#2d2d2d">STORYBOARD 2: Descubrimiento de Emprendedores Locales</text>
+  <text x="600" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#666">Escenario: Un usuario quiere conocer los emprendedores del mercado y sus ubicaciones</text>
+  
+  <!-- Panel 1 -->
+  <rect x="30" y="85" width="270" height="330" rx="8" fill="white" stroke="#ddd" stroke-width="2"/>
+  <text x="165" y="112" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#333">1. Explora Emprendedores</text>
+  <rect x="50" y="125" width="230" height="160" rx="4" fill="#e8e3de"/>
+  <rect x="50" y="125" width="230" height="25" rx="4" fill="#d5cfc8"/>
+  <circle cx="62" cy="137" r="4" fill="#ff5f57"/>
+  <circle cx="75" cy="137" r="4" fill="#ffbd2e"/>
+  <circle cx="88" cy="137" r="4" fill="#28c940"/>
+  <!-- Emprendedores page preview -->
+  <rect x="60" y="160" width="210" height="25" rx="3" fill="#d4a373"/>
+  <text x="165" y="177" text-anchor="middle" font-family="Arial" font-size="9" fill="white">Emprendedores (activo)</text>
+  <!-- Seller cards -->
+  <rect x="60" y="193" width="95" height="40" rx="4" fill="#f0c9a9"/>
+  <text x="107" y="208" text-anchor="middle" font-family="Arial" font-size="7" fill="#555">Emporio</text>
+  <text x="107" y="220" text-anchor="middle" font-family="Arial" font-size="7" fill="#555">Avalon</text>
+  <rect x="162" y="193" width="95" height="40" rx="4" fill="#e9c9a0"/>
+  <text x="209" y="208" text-anchor="middle" font-family="Arial" font-size="7" fill="#555">Rincón</text>
+  <text x="209" y="220" text-anchor="middle" font-family="Arial" font-size="7" fill="#555">Guegue</text>
+  <rect x="60" y="240" width="95" height="40" rx="4" fill="#e9c9a0"/>
+  <text x="107" y="255" text-anchor="middle" font-family="Arial" font-size="7" fill="#555">MAVS</text>
+  <text x="107" y="267" text-anchor="middle" font-family="Arial" font-size="7" fill="#555">Jewelry</text>
+  <rect x="162" y="240" width="95" height="40" rx="4" fill="#f0c9a9"/>
+  <text x="209" y="255" text-anchor="middle" font-family="Arial" font-size="7" fill="#555">Dali</text>
+  <text x="209" y="267" text-anchor="middle" font-family="Arial" font-size="7" fill="#555">Moda</text>
+  <circle cx="165" cy="320" r="18" fill="#d4a373"/>
+  <text x="165" y="325" text-anchor="middle" font-family="Arial" font-size="14" fill="white">👨</text>
+  <text x="165" y="355" text-anchor="middle" font-family="Arial" font-size="11" fill="#555">Pedro entra a</text>
+  <text x="165" y="370" text-anchor="middle" font-family="Arial" font-size="10" fill="#888">"Emprendedores"</text>
+  <rect x="70" y="375" width="190" height="30" rx="15" fill="#d4a373" opacity="0.9"/>
+  <text x="165" y="394" text-anchor="middle" font-family="Arial" font-size="11" fill="white">"¿Quiénes venden aquí?"</text>
+
+  <!-- Arrow 1 -->
+  <text x="320" y="270" font-family="Arial" font-size="30" fill="#d4a373">→</text>
+
+  <!-- Panel 2 -->
+  <rect x="340" y="85" width="270" height="330" rx="8" fill="white" stroke="#ddd" stroke-width="2"/>
+  <text x="475" y="112" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#333">2. Ve las tarjetas</text>
+  <rect x="360" y="125" width="230" height="160" rx="4" fill="#e8e3de"/>
+  <!-- Expanded card view -->
+  <!-- Card 1 -->
+  <rect x="365" y="158" width="220" height="42" rx="5" fill="white" stroke="#ddd"/>
+  <rect x="370" y="162" width="30" height="30" rx="4" fill="#c8a882"/>
+  <text x="408" y="175" font-family="Arial" font-size="8" font-weight="bold" fill="#333">El Rincón de Mi Guegue</text>
+  <text x="408" y="188" font-family="Arial" font-size="7" fill="#888">🧑‍🍳 Vilma Arenas · Alimentación</text>
+  <text x="560" y="185" font-family="Arial" font-size="9" fill="#d4a373">→</text>
+  <!-- Card 2 -->
+  <rect x="365" y="205" width="220" height="42" rx="5" fill="white" stroke="#ddd"/>
+  <rect x="370" y="209" width="30" height="30" rx="4" fill="#c8a882"/>
+  <text x="408" y="222" font-family="Arial" font-size="8" font-weight="bold" fill="#333">Emporio Avalon</text>
+  <text x="408" y="235" font-family="Arial" font-size="7" fill="#888">🖌️ José Reyes · Artesanía</text>
+  <text x="560" y="232" font-family="Arial" font-size="9" fill="#d4a373">→</text>
+  <!-- Card 3 -->
+  <rect x="365" y="252" width="220" height="42" rx="5" fill="white" stroke="#ddd"/>
+  <rect x="370" y="256" width="30" height="30" rx="4" fill="#c8a882"/>
+  <text x="408" y="269" font-family="Arial" font-size="8" font-weight="bold" fill="#333">MAVS Jewelry</text>
+  <text x="408" y="282" font-family="Arial" font-size="7" fill="#888">💎 Angélica Venegas · Joyas</text>
+  <text x="560" y="279" font-family="Arial" font-size="9" fill="#d4a373">→</text>
+  <!-- Card 4 -->
+  <rect x="365" y="299" width="220" height="42" rx="5" fill="white" stroke="#ddd"/>
+  <rect x="370" y="303" width="30" height="30" rx="4" fill="#c8a882"/>
+  <text x="408" y="316" font-family="Arial" font-size="8" font-weight="bold" fill="#333">Dali Moda Chile</text>
+  <text x="408" y="329" font-family="Arial" font-size="7" fill="#888">👗 Yessica Díaz · Moda</text>
+  <text x="560" y="326" font-family="Arial" font-size="9" fill="#d4a373">→</text>
+  
+  <circle cx="475" cy="355" r="18" fill="#e9c9a0"/>
+  <text x="475" y="360" text-anchor="middle" font-family="Arial" font-size="14" fill="white">👁️</text>
+  <text x="475" y="383" text-anchor="middle" font-family="Arial" font-size="10" fill="#555">Explora las tarjetas</text>
+  <rect x="380" y="390" width="190" height="18" rx="9" fill="#d4a373" opacity="0.9"/>
+  <text x="475" y="403" text-anchor="middle" font-family="Arial" font-size="10" fill="white">"¡Qué variedad!"</text>
+
+  <!-- Arrow 2 -->
+  <text x="630" y="270" font-family="Arial" font-size="30" fill="#d4a373">→</text>
+
+  <!-- Panel 3 -->
+  <rect x="650" y="85" width="270" height="330" rx="8" fill="white" stroke="#ddd" stroke-width="2"/>
+  <text x="785" y="112" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#333">3. Perfil del vendedor</text>
+  <rect x="670" y="125" width="230" height="160" rx="4" fill="#e8e3de"/>
+  <!-- Seller profile -->
+  <rect x="678" y="158" width="215" height="45" rx="4" fill="white" stroke="#ddd"/>
+  <rect x="683" y="163" width="35" height="35" rx="17" fill="#c8a882"/>
+  <text x="725" y="178" font-family="Arial" font-size="9" font-weight="bold" fill="#333">Vilma Arenas</text>
+  <text x="725" y="191" font-family="Arial" font-size="7" fill="#888">El Rincón de Mi Guegue</text>
+  <!-- Info -->
+  <text x="683" y="218" font-family="Arial" font-size="7" font-weight="bold" fill="#555">📍 Ubicación:</text>
+  <text x="750" y="218" font-family="Arial" font-size="7" fill="#888">La Cisterna, RM</text>
+  <text x="683" y="232" font-family="Arial" font-size="7" font-weight="bold" fill="#555">📦 Productos:</text>
+  <text x="750" y="232" font-family="Arial" font-size="7" fill="#888">Sales gourmet, tés</text>
+  <text x="683" y="246" font-family="Arial" font-size="7" font-weight="bold" fill="#555">📞 Contacto:</text>
+  <text x="750" y="246" font-family="Arial" font-size="7" fill="#888">+569 6615 4084</text>
+  <!-- Contact buttons -->
+  <rect x="678" y="258" width="100" height="18" rx="9" fill="#25D366"/>
+  <text x="728" y="270" text-anchor="middle" font-family="Arial" font-size="7" font-weight="bold" fill="white">💬 WhatsApp</text>
+  <rect x="785" y="258" width="100" height="18" rx="9" fill="#E1306C"/>
+  <text x="835" y="270" text-anchor="middle" font-family="Arial" font-size="7" font-weight="bold" fill="white">📸 Instagram</text>
+  <!-- Mini products -->
+  <rect x="678" y="283" width="40" height="35" rx="3" fill="#f0c9a9"/>
+  <rect x="724" y="283" width="40" height="35" rx="3" fill="#f0c9a9"/>
+  <rect x="770" y="283" width="40" height="35" rx="3" fill="#f0c9a9"/>
+  
+  <circle cx="785" cy="355" r="18" fill="#e9c9a0"/>
+  <text x="785" y="360" text-anchor="middle" font-family="Arial" font-size="14" fill="white">📋</text>
+  <text x="785" y="383" text-anchor="middle" font-family="Arial" font-size="10" fill="#555">Lee la información</text>
+  <rect x="700" y="390" width="170" height="18" rx="9" fill="#d4a373" opacity="0.9"/>
+  <text x="785" y="403" text-anchor="middle" font-family="Arial" font-size="10" fill="white">"Me encanta, la contactaré"</text>
+
+  <!-- Arrow 3 -->
+  <text x="940" y="270" font-family="Arial" font-size="30" fill="#d4a373">→</text>
+
+  <!-- Panel 4 -->
+  <rect x="960" y="85" width="220" height="330" rx="8" fill="white" stroke="#ddd" stroke-width="2"/>
+  <text x="1070" y="112" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#333">4. ¡Contacta!</text>
+  <rect x="975" y="125" width="190" height="130" rx="4" fill="#e8e3de"/>
+  <!-- Map mockup -->
+  <rect x="985" y="155" width="170" height="70" rx="4" fill="#e0f4ff"/>
+  <text x="1070" y="175" text-anchor="middle" font-family="Arial" font-size="8" font-weight="bold" fill="#333">📍 Ubicación</text>
+  <rect x="1000" y="185" width="140" height="20" rx="4" fill="#c8e6c9"/>
+  <text x="1070" y="199" text-anchor="middle" font-family="Arial" font-size="8" fill="#2d2d2d">Mercado Modelo, La Cisterna</text>
+  <!-- Contact -->
+  <rect x="985" y="230" width="170" height="22" rx="11" fill="#25D366"/>
+  <text x="1070" y="244" text-anchor="middle" font-family="Arial" font-size="8" font-weight="bold" fill="white">💬 Contactar ahora</text>
+  
+  <circle cx="1070" cy="310" r="18" fill="#28c940"/>
+  <text x="1070" y="315" text-anchor="middle" font-family="Arial" font-size="14" fill="white">✓</text>
+  <text x="1070" y="345" text-anchor="middle" font-family="Arial" font-size="11" fill="#555">¡Contacto exitoso!</text>
+  <text x="1070" y="360" text-anchor="middle" font-family="Arial" font-size="10" fill="#888">WhatsApp abierto</text>
+  <rect x="985" y="370" width="180" height="35" rx="15" fill="#25D366" opacity="0.9"/>
+  <text x="1075" y="385" text-anchor="middle" font-family="Arial" font-size="11" fill="white">"Hola Vilma, vi tus</text>
+  <text x="1075" y="398" text-anchor="middle" font-family="Arial" font-size="10" fill="white">productos en la web"</text>
+
+  <!-- Bottom result bar -->
+  <rect x="30" y="440" width="1150" height="55" rx="10" fill="#d4a373" opacity="0.15"/>
+  <text x="600" y="465" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#2d2d2d">Resultado: El usuario descubre emprendedores locales, conoce su historia, productos y ubicación, y puede contactarlos al instante.</text>
+  <text x="600" y="485" text-anchor="middle" font-family="Arial" font-size="12" fill="#666">Mejora: Perfiles de emprendedor con tarjetas visuales, mapa de ubicación y acceso directo a WhatsApp/Instagram.</text>
+
+  <!-- Second row panels -->
+  <!-- Panel 5 -->
+  <rect x="30" y="510" width="570" height="260" rx="10" fill="#2d2d2d" opacity="0.05"/>
+  <text x="315" y="542" text-anchor="middle" font-family="Arial" font-size="14" font-weight="bold" fill="#2d2d2d">Problemas actuales en Emprendedores</text>
+  <text x="50" y="572" font-family="Arial" font-size="11" font-weight="bold" fill="#c0392b">❌ Situación actual:</text>
+  <text x="50" y="597" font-family="Arial" font-size="10" fill="#555">• La página "Emprendedores" es en realidad un listado de productos WooCommerce por categoría</text>
+  <text x="50" y="617" font-family="Arial" font-size="10" fill="#555">• No hay tarjetas de presentación de cada vendedor con su historia</text>
+  <text x="50" y="637" font-family="Arial" font-size="10" fill="#555">• La información de contacto está dispersa en páginas individuales</text>
+  <text x="50" y="657" font-family="Arial" font-size="10" fill="#555">• No se ve la ubicación física del emprendedor</text>
+  <text x="50" y="677" font-family="Arial" font-size="10" fill="#555">• No hay muestra rápida de productos destacados por vendedor</text>
+
+  <text x="50" y="712" font-family="Arial" font-size="11" font-weight="bold" fill="#27ae60">✅ Propuesta de mejora:</text>
+  <text x="50" y="737" font-family="Arial" font-size="10" fill="#555">• Galería de tarjetas de emprendedores con foto, nombre, rubro y descripción breve</text>
+  <text x="50" y="757" font-family="Arial" font-size="10" fill="#555">• Perfil detallado con historia, productos destacados, contacto directo y ubicación en mapa</text>
+
+  <!-- Panel 6 -->
+  <rect x="630" y="510" width="550" height="260" rx="10" fill="#fff" stroke="#d4a373" stroke-width="1.5"/>
+  <text x="905" y="542" text-anchor="middle" font-family="Arial" font-size="13" font-weight="bold" fill="#2d2d2d">📱 Flujo de interacción completo</text>
+  
+  <!-- Flow diagram -->
+  <rect x="660" y="565" width="130" height="40" rx="8" fill="#d4a373"/>
+  <text x="725" y="580" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="white">1. Menú</text>
+  <text x="725" y="595" text-anchor="middle" font-family="Arial" font-size="9" fill="white">Emprendedores</text>
+  
+  <text x="800" y="590" font-family="Arial" font-size="20" fill="#d4a373">→</text>
+  
+  <rect x="830" y="565" width="130" height="40" rx="8" fill="#e9c9a0"/>
+  <text x="895" y="580" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#333">2. Tarjetas</text>
+  <text x="895" y="595" text-anchor="middle" font-family="Arial" font-size="9" fill="#555">Vista general</text>
+  
+  <text x="970" y="590" font-family="Arial" font-size="20" fill="#d4a373">→</text>
+  
+  <rect x="1000" y="565" width="150" height="40" rx="8" fill="#c8a882"/>
+  <text x="1075" y="580" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="white">3. Perfil</text>
+  <text x="1075" y="595" text-anchor="middle" font-family="Arial" font-size="9" fill="white">Info + productos</text>
+
+  <text x="725" y="655" text-anchor="middle" font-family="Arial" font-size="20" fill="#d4a373">↙</text>
+  <text x="895" y="655" text-anchor="middle" font-family="Arial" font-size="20" fill="#d4a373">↓</text>
+  <text x="1075" y="655" text-anchor="middle" font-family="Arial" font-size="20" fill="#d4a373">↘</text>
+
+  <rect x="660" y="670" width="130" height="40" rx="8" fill="#25D366"/>
+  <text x="725" y="685" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="white">💬 WhatsApp</text>
+  <text x="725" y="700" text-anchor="middle" font-family="Arial" font-size="9" fill="white">Contacto directo</text>
+  
+  <rect x="830" y="670" width="130" height="40" rx="8" fill="#E1306C"/>
+  <text x="895" y="685" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="white">📸 Instagram</text>
+  <text x="895" y="700" text-anchor="middle" font-family="Arial" font-size="9" fill="white">Ver más</text>
+
+  <rect x="1000" y="670" width="150" height="40" rx="8" fill="#4285F4"/>
+  <text x="1075" y="685" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="white">📍 Cómo llegar</text>
+  <text x="1075" y="700" text-anchor="middle" font-family="Arial" font-size="9" fill="white">Google Maps</text>
+
+  <text x="905" y="745" text-anchor="middle" font-family="Arial" font-size="10" fill="#888">El usuario elige cómo contactar: WhatsApp, Instagram o ver ubicación en el mapa</text>
+</svg>

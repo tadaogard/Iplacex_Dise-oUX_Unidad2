@@ -1,0 +1,486 @@
+{
+  "version": "2.13",
+  "children": [
+  {
+    "id": "bg-main",
+    "type": "rectangle",
+    "x": 0,
+    "y": 0,
+    "width": 1600,
+    "height": 1000,
+    "fill": "#F9FAFB"
+  },
+  {
+    "id": "header-bg",
+    "type": "rectangle",
+    "x": 40,
+    "y": 40,
+    "width": 1520,
+    "height": 140,
+    "borderRadius": 8,
+    "fill": "#FFFFFF",
+    "stroke": "#E5E7EB"
+  },
+  {
+    "id": "main-title",
+    "type": "text",
+    "x": 70,
+    "y": 70,
+    "content": "Customer Journey Map: Búsqueda y Contacto en emprendedoresitinerantes.cl",
+    "fontFamily": "Inter",
+    "fontSize": 28,
+    "fontWeight": "bold",
+    "fill": "#1F2937"
+  },
+  {
+    "id": "persona-info",
+    "type": "text",
+    "x": 70,
+    "y": 120,
+    "content": "Persona: María (35 años) | Objetivo: Buscar un regalo artesanal y contactar al vendedor para coordinar la compra.",
+    "fontFamily": "Inter",
+    "fontSize": 16,
+    "fontWeight": "normal",
+    "fill": "#4B5563"
+  },
+  {
+    "id": "row-bg-acciones",
+    "type": "rectangle",
+    "x": 40,
+    "y": 280,
+    "width": 1520,
+    "height": 140,
+    "fill": "#FFFFFF",
+    "stroke": "#E5E7EB"
+  },
+  {
+    "id": "row-bg-pensamientos",
+    "type": "rectangle",
+    "x": 40,
+    "y": 440,
+    "width": 1520,
+    "height": 120,
+    "fill": "#F3F4F6",
+    "stroke": "#E5E7EB"
+  },
+  {
+    "id": "row-bg-emociones",
+    "type": "rectangle",
+    "x": 40,
+    "y": 580,
+    "width": 1520,
+    "height": 180,
+    "fill": "#FFFFFF",
+    "stroke": "#E5E7EB"
+  },
+  {
+    "id": "row-bg-oportunidades",
+    "type": "rectangle",
+    "x": 40,
+    "y": 780,
+    "width": 1520,
+    "height": 140,
+    "fill": "#FFFBEB",
+    "stroke": "#FDE68A"
+  },
+  {
+    "id": "label-acciones",
+    "type": "text",
+    "x": 60,
+    "y": 340,
+    "content": "Acciones\n(Touchpoints)",
+    "fontFamily": "Inter",
+    "fontSize": 16,
+    "fontWeight": "bold",
+    "fill": "#374151"
+  },
+  {
+    "id": "label-pensamientos",
+    "type": "text",
+    "x": 60,
+    "y": 485,
+    "content": "Pensamientos\n(Citas)",
+    "fontFamily": "Inter",
+    "fontSize": 16,
+    "fontWeight": "bold",
+    "fill": "#374151"
+  },
+  {
+    "id": "label-emociones",
+    "type": "text",
+    "x": 60,
+    "y": 660,
+    "content": "Curva\nEmocional",
+    "fontFamily": "Inter",
+    "fontSize": 16,
+    "fontWeight": "bold",
+    "fill": "#374151"
+  },
+  {
+    "id": "label-oportunidades",
+    "type": "text",
+    "x": 60,
+    "y": 835,
+    "content": "Oportunidades\nde Mejora",
+    "fontFamily": "Inter",
+    "fontSize": 16,
+    "fontWeight": "bold",
+    "fill": "#D97706"
+  },
+  {
+    "id": "col-1-bg",
+    "type": "rectangle",
+    "x": 250,
+    "y": 210,
+    "width": 250,
+    "height": 50,
+    "borderRadius": 4,
+    "fill": "#DBEAFE"
+  },
+  {
+    "id": "col-1-title",
+    "type": "text",
+    "x": 270,
+    "y": 225,
+    "content": "1. Inicio",
+    "fontFamily": "Inter",
+    "fontSize": 16,
+    "fontWeight": "bold",
+    "fill": "#1D4ED8"
+  },
+  {
+    "id": "col-2-bg",
+    "type": "rectangle",
+    "x": 520,
+    "y": 210,
+    "width": 250,
+    "height": 50,
+    "borderRadius": 4,
+    "fill": "#DBEAFE"
+  },
+  {
+    "id": "col-2-title",
+    "type": "text",
+    "x": 540,
+    "y": 225,
+    "content": "2. Exploración",
+    "fontFamily": "Inter",
+    "fontSize": 16,
+    "fontWeight": "bold",
+    "fill": "#1D4ED8"
+  },
+  {
+    "id": "col-3-bg",
+    "type": "rectangle",
+    "x": 790,
+    "y": 210,
+    "width": 250,
+    "height": 50,
+    "borderRadius": 4,
+    "fill": "#DBEAFE"
+  },
+  {
+    "id": "col-3-title",
+    "type": "text",
+    "x": 810,
+    "y": 225,
+    "content": "3. Evaluación",
+    "fontFamily": "Inter",
+    "fontSize": 16,
+    "fontWeight": "bold",
+    "fill": "#1D4ED8"
+  },
+  {
+    "id": "col-4-bg",
+    "type": "rectangle",
+    "x": 1060,
+    "y": 210,
+    "width": 250,
+    "height": 50,
+    "borderRadius": 4,
+    "fill": "#DBEAFE"
+  },
+  {
+    "id": "col-4-title",
+    "type": "text",
+    "x": 1080,
+    "y": 225,
+    "content": "4. Contacto",
+    "fontFamily": "Inter",
+    "fontSize": 16,
+    "fontWeight": "bold",
+    "fill": "#1D4ED8"
+  },
+  {
+    "id": "col-5-bg",
+    "type": "rectangle",
+    "x": 1330,
+    "y": 210,
+    "width": 220,
+    "height": 50,
+    "borderRadius": 4,
+    "fill": "#DBEAFE"
+  },
+  {
+    "id": "col-5-title",
+    "type": "text",
+    "x": 1350,
+    "y": 225,
+    "content": "5. Espera",
+    "fontFamily": "Inter",
+    "fontSize": 16,
+    "fontWeight": "bold",
+    "fill": "#1D4ED8"
+  },
+  {
+    "id": "txt-acc-1",
+    "type": "text",
+    "x": 260,
+    "y": 300,
+    "content": "Entra al sitio y ve el\nlistado general de las\ntiendas asociadas.",
+    "fontFamily": "Inter",
+    "fontSize": 14,
+    "fill": "#000000"
+  },
+  {
+    "id": "txt-acc-2",
+    "type": "text",
+    "x": 530,
+    "y": 300,
+    "content": "Ingresa a una tienda,\nrevisa la info y ve la\ngalería de productos.",
+    "fontFamily": "Inter",
+    "fontSize": 14,
+    "fill": "#000000"
+  },
+  {
+    "id": "txt-acc-3",
+    "type": "text",
+    "x": 800,
+    "y": 300,
+    "content": "Selecciona un producto.\nNota que no hay botón\nde compra, solo un\nformulario de contacto.",
+    "fontFamily": "Inter",
+    "fontSize": 14,
+    "fill": "#000000"
+  },
+  {
+    "id": "txt-acc-4",
+    "type": "text",
+    "x": 1070,
+    "y": 300,
+    "content": "Duda entre ir al IG\ndel vendedor o llenar\nel formulario. Decide\nenviar el formulario.",
+    "fontFamily": "Inter",
+    "fontSize": 14,
+    "fill": "#000000"
+  },
+  {
+    "id": "txt-acc-5",
+    "type": "text",
+    "x": 1340,
+    "y": 300,
+    "content": "Cierra la página.\nDebe esperar que el\nvendedor responda\nsu correo.",
+    "fontFamily": "Inter",
+    "fontSize": 14,
+    "fill": "#000000"
+  },
+  {
+    "id": "txt-pen-1",
+    "type": "text",
+    "x": 260,
+    "y": 460,
+    "content": "\"A ver qué tiendas y\nregalos originales\nencuentro por aquí.\"",
+    "fontFamily": "Inter",
+    "fontSize": 13,
+    "fill": "#4B5563"
+  },
+  {
+    "id": "txt-pen-2",
+    "type": "text",
+    "x": 530,
+    "y": 460,
+    "content": "\"Me gusta el estilo\nde esta tienda, voy a\nmirar qué tienen.\"",
+    "fontFamily": "Inter",
+    "fontSize": 13,
+    "fill": "#4B5563"
+  },
+  {
+    "id": "txt-pen-3",
+    "type": "text",
+    "x": 800,
+    "y": 460,
+    "content": "\"Ah, no puedo comprar\ndirecto... tengo que\nmandarles un mensaje.\"",
+    "fontFamily": "Inter",
+    "fontSize": 13,
+    "fill": "#4B5563"
+  },
+  {
+    "id": "txt-pen-4",
+    "type": "text",
+    "x": 1070,
+    "y": 460,
+    "content": "\"Llenaré el formulario\na ver si tienen stock\ny cómo es el envío.\"",
+    "fontFamily": "Inter",
+    "fontSize": 13,
+    "fill": "#4B5563"
+  },
+  {
+    "id": "txt-pen-5",
+    "type": "text",
+    "x": 1340,
+    "y": 460,
+    "content": "\"Ojalá me respondan\nrápido, necesito el\nregalo para esta semana.\"",
+    "fontFamily": "Inter",
+    "fontSize": 13,
+    "fill": "#4B5563"
+  },
+  {
+    "id": "emo-1",
+    "type": "rectangle",
+    "x": 350,
+    "y": 600,
+    "width": 40,
+    "height": 40,
+    "borderRadius": 20,
+    "fill": "#86EFAC"
+  },
+  {
+    "id": "emo-1-txt",
+    "type": "text",
+    "x": 358,
+    "y": 610,
+    "content": "😊",
+    "fontFamily": "Inter",
+    "fontSize": 20,
+    "fill": "#000000"
+  },
+  {
+    "id": "emo-2",
+    "type": "rectangle",
+    "x": 620,
+    "y": 620,
+    "width": 40,
+    "height": 40,
+    "borderRadius": 20,
+    "fill": "#BBF7D0"
+  },
+  {
+    "id": "emo-2-txt",
+    "type": "text",
+    "x": 628,
+    "y": 630,
+    "content": "🙂",
+    "fontFamily": "Inter",
+    "fontSize": 20,
+    "fill": "#000000"
+  },
+  {
+    "id": "emo-3",
+    "type": "rectangle",
+    "x": 890,
+    "y": 710,
+    "width": 40,
+    "height": 40,
+    "borderRadius": 20,
+    "fill": "#FCA5A5"
+  },
+  {
+    "id": "emo-3-txt",
+    "type": "text",
+    "x": 898,
+    "y": 720,
+    "content": "😕",
+    "fontFamily": "Inter",
+    "fontSize": 20,
+    "fill": "#000000"
+  },
+  {
+    "id": "emo-4",
+    "type": "rectangle",
+    "x": 1160,
+    "y": 670,
+    "width": 40,
+    "height": 40,
+    "borderRadius": 20,
+    "fill": "#FDE047"
+  },
+  {
+    "id": "emo-4-txt",
+    "type": "text",
+    "x": 1168,
+    "y": 680,
+    "content": "😐",
+    "fontFamily": "Inter",
+    "fontSize": 20,
+    "fill": "#000000"
+  },
+  {
+    "id": "emo-5",
+    "type": "rectangle",
+    "x": 1420,
+    "y": 690,
+    "width": 40,
+    "height": 40,
+    "borderRadius": 20,
+    "fill": "#FDBA74"
+  },
+  {
+    "id": "emo-5-txt",
+    "type": "text",
+    "x": 1428,
+    "y": 700,
+    "content": "😟",
+    "fontFamily": "Inter",
+    "fontSize": 20,
+    "fill": "#000000"
+  },
+  {
+    "id": "txt-opt-1",
+    "type": "text",
+    "x": 260,
+    "y": 800,
+    "content": "Aclarar en la Home\nque el sitio es un\ncatálogo y la compra\nes con el vendedor.",
+    "fontFamily": "Inter",
+    "fontSize": 14,
+    "fill": "#000000"
+  },
+  {
+    "id": "txt-opt-2",
+    "type": "text",
+    "x": 530,
+    "y": 800,
+    "content": "Añadir filtros\ninternos por tipo\nde producto dentro\nde cada tienda.",
+    "fontFamily": "Inter",
+    "fontSize": 14,
+    "fill": "#000000"
+  },
+  {
+    "id": "txt-opt-3",
+    "type": "text",
+    "x": 800,
+    "y": 800,
+    "content": "Indicar en la ficha\nsi hay stock y dar\nprecios referenciales\npara evitar dudas.",
+    "fontFamily": "Inter",
+    "fontSize": 14,
+    "fill": "#000000"
+  },
+  {
+    "id": "txt-opt-4",
+    "type": "text",
+    "x": 1070,
+    "y": 800,
+    "content": "Reemplazar o sumar\nal formulario un botón\ndirecto de WhatsApp\npara mayor rapidez.",
+    "fontFamily": "Inter",
+    "fontSize": 14,
+    "fill": "#000000"
+  },
+  {
+    "id": "txt-opt-5",
+    "type": "text",
+    "x": 1340,
+    "y": 800,
+    "content": "Enviar correo\nautomático indicando\nel tiempo estimado\nen que responderán.",
+    "fontFamily": "Inter",
+    "fontSize": 14,
+    "fill": "#000000"
+  }
+]
+}

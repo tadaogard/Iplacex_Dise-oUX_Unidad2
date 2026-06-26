@@ -1,0 +1,343 @@
+{
+  "version": "2.13",
+  "children": [
+    {
+      "type": "rectangle",
+      "id": "background",
+      "x": -2,
+      "y": 5,
+      "fill": "#FFFFFF",
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "type": "rectangle",
+      "id": "vertical-line",
+      "x": 598,
+      "y": 0,
+      "fill": "#333333",
+      "width": 4,
+      "height": 800
+    },
+    {
+      "type": "rectangle",
+      "id": "horizontal-line",
+      "x": 0,
+      "y": 398,
+      "fill": "#333333",
+      "width": 1200,
+      "height": 4
+    },
+    {
+      "type": "text",
+      "id": "label-dice",
+      "x": 250,
+      "y": 50,
+      "fill": "#000000",
+      "content": "DICE",
+      "fontFamily": "Inter",
+      "fontSize": 48,
+      "fontWeight": "bold"
+    },
+    {
+      "type": "text",
+      "id": "label-piensa",
+      "x": 850,
+      "y": 50,
+      "fill": "#000000",
+      "content": "PIENSA",
+      "fontFamily": "Inter",
+      "fontSize": 48,
+      "fontWeight": "bold"
+    },
+    {
+      "type": "text",
+      "id": "label-hace",
+      "x": 250,
+      "y": 450,
+      "fill": "#000000",
+      "content": "HACE",
+      "fontFamily": "Inter",
+      "fontSize": 48,
+      "fontWeight": "bold"
+    },
+    {
+      "type": "text",
+      "id": "label-siente",
+      "x": 850,
+      "y": 450,
+      "fill": "#000000",
+      "content": "SIENTE",
+      "fontFamily": "Inter",
+      "fontSize": 48,
+      "fontWeight": "bold"
+    },
+    {
+      "type": "rectangle",
+      "id": "center-circle",
+      "x": 500,
+      "y": 300,
+      "fill": "#E5E7EB",
+      "width": 200,
+      "height": 200,
+      "stroke": "#000000"
+    },
+    {
+      "type": "text",
+      "id": "center-user-text",
+      "x": 540,
+      "y": 390,
+      "fill": "#000000",
+      "content": "USUARIO",
+      "fontFamily": "Inter",
+      "fontSize": 24,
+      "fontWeight": "bold"
+    },
+    {
+      "type": "rectangle",
+      "id": "postit-dice-1",
+      "x": 45,
+      "y": 130,
+      "fill": "#FDE047",
+      "width": 200,
+      "height": 150
+    },
+    {
+      "type": "text",
+      "id": "text-dice-1",
+      "x": 74,
+      "y": 186,
+      "fill": "#000000",
+      "content": "Me gusta apoyar a\nemprendedores.",
+      "fontFamily": "Inter",
+      "fontSize": 16,
+      "fontWeight": "normal"
+    },
+    {
+      "type": "rectangle",
+      "id": "postit-dice-2",
+      "x": 390,
+      "y": 75,
+      "fill": "#FDE047",
+      "width": 200,
+      "height": 150
+    },
+    {
+      "type": "text",
+      "id": "text-dice-2",
+      "x": 425,
+      "y": 130,
+      "fill": "#000000",
+      "content": "Busco productos\noriginales.",
+      "fontFamily": "Inter",
+      "fontSize": 16,
+      "fontWeight": "normal"
+    },
+    {
+      "type": "rectangle",
+      "id": "postit-piensa-1",
+      "x": 626,
+      "y": 111,
+      "fill": "#93C5FD",
+      "width": 200,
+      "height": 150
+    },
+    {
+      "type": "text",
+      "id": "text-piensa-1",
+      "x": 656,
+      "y": 164,
+      "fill": "#000000",
+      "content": "¿Será un producto\nde buena calidad?",
+      "fontFamily": "Inter",
+      "fontSize": 16,
+      "fontWeight": "normal"
+    },
+    {
+      "type": "rectangle",
+      "id": "postit-piensa-2",
+      "x": 1000,
+      "y": 111,
+      "fill": "#93C5FD",
+      "width": 200,
+      "height": 150
+    },
+    {
+      "type": "text",
+      "id": "text-piensa-2",
+      "x": 1040,
+      "y": 167,
+      "fill": "#000000",
+      "content": "Quiero comparar\nantes de decidir.",
+      "fontFamily": "Inter",
+      "fontSize": 16,
+      "fontWeight": "normal"
+    },
+    {
+      "type": "rectangle",
+      "id": "postit-hace-1",
+      "x": 0,
+      "y": 502,
+      "fill": "#86EFAC",
+      "width": 200,
+      "height": 150
+    },
+    {
+      "type": "text",
+      "id": "text-hace-1",
+      "x": 37,
+      "y": 558,
+      "fill": "#000000",
+      "content": "Revisa distintos\nemprendedores.",
+      "fontFamily": "Inter",
+      "fontSize": 16,
+      "fontWeight": "normal"
+    },
+    {
+      "type": "rectangle",
+      "id": "postit-hace-2",
+      "x": 398,
+      "y": 646,
+      "fill": "#86EFAC",
+      "width": 200,
+      "height": 150
+    },
+    {
+      "type": "text",
+      "id": "text-hace-2",
+      "x": 438,
+      "y": 708,
+      "fill": "#000000",
+      "content": "Compara precios\ny alternativas.",
+      "fontFamily": "Inter",
+      "fontSize": 16,
+      "fontWeight": "normal"
+    },
+    {
+      "type": "rectangle",
+      "id": "postit-siente-1",
+      "x": 602,
+      "y": 508,
+      "fill": "#FCA5A5",
+      "width": 200,
+      "height": 150
+    },
+    {
+      "type": "text",
+      "id": "text-siente-1",
+      "x": 631,
+      "y": 558,
+      "fill": "#000000",
+      "content": "Entusiasmo por\nproductos nuevos.",
+      "fontFamily": "Inter",
+      "fontSize": 16,
+      "fontWeight": "normal"
+    },
+    {
+      "type": "rectangle",
+      "id": "postit-siente-2",
+      "x": 998,
+      "y": 505,
+      "fill": "#FCA5A5",
+      "width": 200,
+      "height": 150
+    },
+    {
+      "type": "text",
+      "id": "text-siente-2",
+      "x": 1040,
+      "y": 564,
+      "fill": "#000000",
+      "content": "Duda antes de\nrealizar la compra.",
+      "fontFamily": "Inter",
+      "fontSize": 16,
+      "fontWeight": "normal"
+    },
+    {
+      "type": "rectangle",
+      "id": "HaX54",
+      "x": 263,
+      "y": 233,
+      "fill": "#FDE047",
+      "width": 200,
+      "height": 150
+    },
+    {
+      "type": "text",
+      "id": "VGLEt",
+      "x": 295,
+      "y": 277,
+      "fill": "#000000",
+      "textGrowth": "fixed-width-height",
+      "width": 168,
+      "height": 61,
+      "content": "Prefiero comprar en\nsitios seguros \ny confiables",
+      "fontFamily": "Inter",
+      "fontSize": 16,
+      "fontWeight": "normal"
+    },
+    {
+      "type": "rectangle",
+      "id": "DkRgo",
+      "x": 811,
+      "y": 237,
+      "fill": "#93C5FD",
+      "width": 200,
+      "height": 150
+    },
+    {
+      "type": "text",
+      "id": "RQqRH",
+      "x": 823,
+      "y": 289,
+      "fill": "#000000",
+      "textGrowth": "fixed-width-height",
+      "width": 177,
+      "height": 42,
+      "content": "Espero que el proceso\nde compra sea sencillo",
+      "fontFamily": "Inter",
+      "fontSize": 16,
+      "fontWeight": "normal"
+    },
+    {
+      "type": "rectangle",
+      "id": "OqS5E",
+      "x": 802,
+      "y": 652,
+      "fill": "#FCA5A5",
+      "width": 200,
+      "height": 150
+    },
+    {
+      "type": "text",
+      "id": "VTgRi",
+      "x": 811,
+      "y": 708,
+      "fill": "#000000",
+      "content": "Satisfaccion cuando \nencuentra lo que busca",
+      "fontFamily": "Inter",
+      "fontSize": 16,
+      "fontWeight": "normal"
+    },
+    {
+      "type": "rectangle",
+      "id": "pomlH",
+      "x": 198,
+      "y": 593,
+      "fill": "#86EFAC",
+      "width": 200,
+      "height": 150
+    },
+    {
+      "type": "text",
+      "id": "o3TFC0",
+      "x": 225,
+      "y": 649,
+      "fill": "#000000",
+      "content": "Busca información \nantes de comprar",
+      "fontFamily": "Inter",
+      "fontSize": 16,
+      "fontWeight": "normal"
+    }
+  ]
+}
